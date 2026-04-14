@@ -13,7 +13,7 @@ class TrayController:
         self.icon_image = self._create_icon_image()
         
         self.menu = pystray.Menu(
-            pystray.MenuItem("🎭 Turn ON Modi Plaster", self.start_plaster),
+            pystray.MenuItem("🎭 Turn ON FaceSwap", self.start_plaster),
             pystray.MenuItem("👩 Turn OFF (Normal Camera)", self.stop_plaster),
             pystray.Menu.SEPARATOR,
             pystray.MenuItem("💻 Add to Windows Startup", self.add_to_startup),
@@ -21,7 +21,7 @@ class TrayController:
             pystray.MenuItem("❌ Exit App Completely", self.exit_app)
         )
         
-        self.icon = pystray.Icon("ModiCam", self.icon_image, "ModiCam Tray", self.menu)
+        self.icon = pystray.Icon("FaceSwap Beta", self.icon_image, "FaceSwap Beta Tray", self.menu)
 
     def _create_icon_image(self):
         img = Image.new('RGB', (64, 64), color='blue')
@@ -52,7 +52,7 @@ class TrayController:
 
     def add_to_startup(self, icon, item):
         startup_dir = os.path.join(os.environ["APPDATA"], "Microsoft", "Windows", "Start Menu", "Programs", "Startup")
-        vbs_path = os.path.join(startup_dir, "ModiCamTray.vbs")
+        vbs_path = os.path.join(startup_dir, "FaceSwapBetaTray.vbs")
         
         pythonw_exe = os.path.join(ROOT_DIR, "venv", "Scripts", "pythonw.exe")
         tray_script = os.path.abspath(__file__)

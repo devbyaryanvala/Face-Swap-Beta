@@ -19,7 +19,7 @@ from core.hardware import AdaptivePerformanceSystem
 
 def main():
     print("====================================")
-    print("   ModiCam - Adaptive Edition v3.0  ")
+    print("   FaceCam - Adaptive Edition v4.0  ")
     print("====================================")
     
     # 1. Start Hardware Tracker
@@ -79,7 +79,7 @@ def main():
             if vcam.is_active:
                 vcam.send_frame(result)
             
-            cv2.imshow("ModiCam Local Preview", result)
+            cv2.imshow("FaceSwap Beta - Local Preview", result)
             if cv2.waitKey(1) & 0xFF == ord('q'):
                 break
                 
@@ -93,7 +93,7 @@ def main():
                 fps_timer = time.time()
                 
     except KeyboardInterrupt:
-        print("\n\n[*] Stopping ModiCam gracefully...")
+        print("\n\n[*] Stopping FaceSwap Beta gracefully...")
     finally:
         cam.stop()
         if vcam.is_active:

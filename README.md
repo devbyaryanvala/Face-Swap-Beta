@@ -1,4 +1,4 @@
-# 🎭 ModiCam — Real-Time AI Face Swap Cam
+# 🎭 FaceSwap Beta — Real-Time AI Face Swap Cam
 
 A real-time, GPU-accelerated face-swapping application that routes a live video feed through a virtual camera (OBS Virtual Camera). Swap your face with any target in real time — usable in Discord, Zoom, Google Meet, and more.
 
@@ -28,8 +28,8 @@ Built with **InsightFace**, **ONNX Runtime (CUDA)**, and **pyvirtualcam**.
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/YOUR_USERNAME/ModiCam.git
-cd ModiCam
+git clone https://github.com/YOUR_USERNAME/FaceSwap-Beta.git
+cd FaceSwap-Beta
 ```
 
 ### 2. Create and activate virtual environment
@@ -52,7 +52,7 @@ Download it manually and place it at:
 assets/inswapper_128.onnx
 ```
 
-> Download link: [inswapper_128.onnx on Hugging Face](https://huggingface.co/deepinsight/inswapper/resolve/main/inswapper_128.onnx)
+> Download link: [inswapper_128.onnx on Hugging Face](https://huggingface.co/Devia/G/blob/main/inswapper_128.onnx)
 
 ### 5. Add your target face image
 
