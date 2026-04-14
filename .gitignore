@@ -1,0 +1,37 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# === Virtual Environment ===
+venv/
+env/
+.venv/
+
+# === AI Models (too large for GitHub — download separately) ===
+assets/*.onnx
+
+# === PyInstaller Build Output ===
+*.spec
+dist/
+build/
+
+# === Crash Logs (auto-generated at runtime) ===
+*_crash.log
+*.log
+
+# === OS / IDE ===
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# === Jupyter (just in case) ===
+.ipynb_checkpoints/

@@ -1,0 +1,23 @@
+# Core dependencies and API restrictions to prevent ABI crashes
+numpy<2.0
+opencv-python<4.11
+opencv-python-headless<4.11
+opencv-contrib-python<4.11
+
+mediapipe
+insightface
+
+# ONNX Runtime and standalone CUDA 12 dependencies for frictionless GPU acceleration
+onnxruntime-gpu
+nvidia-cublas-cu12
+nvidia-cudnn-cu12
+nvidia-cufft-cu12
+nvidia-curand-cu12
+nvidia-cuda-runtime-cu12
+nvidia-nvjitlink-cu12
+
+# Standard Application dependencies
+pyvirtualcam
+pystray
+Pillow
+pyinstaller
